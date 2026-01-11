@@ -1,0 +1,14 @@
+local Fact, N, Result in
+  proc Fact(X)
+    if X <= 1 then
+      Result := 1
+    else
+      Fact(X - 1);
+      Result := Result * X
+    end
+  end;
+  Result = 1;
+  N = 5;
+  Fact(N);
+  print Result
+end

@@ -1,0 +1,6 @@
+local X, Y, Z in
+  X = 5;
+  Y = 10;
+  Z = X + Y * 2;
+  print Z
+end

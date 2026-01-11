@@ -1,0 +1,5 @@
+local X in
+  X = 10;
+  X := X + 5;
+  print X
+end

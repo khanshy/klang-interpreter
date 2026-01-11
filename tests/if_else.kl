@@ -1,0 +1,9 @@
+local X in
+  X = 10;
+  if X < 20 then
+    X := X + 1
+  else
+    X := X - 1
+  end;
+  print X
+end

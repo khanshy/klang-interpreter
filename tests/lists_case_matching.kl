@@ -1,0 +1,9 @@
+local L, Sum in
+  L = [1,2,3];
+  Sum = 0;
+  case L of
+    nil then skip
+    [] H | T then Sum := Sum + H
+  end;
+  print Sum
+end
